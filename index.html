@@ -112,12 +112,17 @@ body{margin:0;background:#f7f9f8}
 #met-portfolio .timeline-item:before{content:"";position:absolute;left:-23px;top:24px;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--soft)}
 #met-portfolio .timeline-item:not(:last-child):after{content:"";position:absolute;left:-19px;top:35px;bottom:-29px;border-left:1px solid var(--line)}
 #met-portfolio .timeline-item .meta{color:var(--accent);font-size:12px;font-weight:650;margin-bottom:7px}
-#met-portfolio .institution-header{display:flex;align-items:center;gap:14px;margin-bottom:8px}
-#met-portfolio .institution-logo{display:block;width:60px;height:60px;object-fit:contain;flex:0 0 60px;background:transparent;border:0;box-shadow:none}
-#met-portfolio .institution-logo.round-logo{border-radius:50%}
+#met-portfolio .institution-header{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+#met-portfolio .institution-emblem{position:relative;display:block;width:58px;height:58px;flex:0 0 58px;overflow:hidden;background:transparent}
+#met-portfolio .institution-logo{position:absolute;display:block;height:auto;max-width:none;background:transparent;border:0;box-shadow:none}
+#met-portfolio .emblem-hbv .institution-logo{width:200%;left:50%;top:4%;transform:translateX(-50%);clip-path:inset(0 0 52% 0)}
+#met-portfolio .emblem-baskent .institution-logo{width:215%;left:50%;top:10%;transform:translateX(-50%);clip-path:inset(0 0 56% 0)}
+#met-portfolio .emblem-medipol .institution-logo{width:600%;left:-29%;top:-212%}
+#met-portfolio .emblem-medipol.wide-source .institution-logo{width:570%;left:0;top:5%}
+#met-portfolio:not([data-theme=dark]) .emblem-medipol .institution-logo{mix-blend-mode:multiply}
 #met-portfolio .institution-info{min-width:0;flex:1}
 #met-portfolio .institution-info .meta{margin-bottom:0}
-@media(max-width:520px){#met-portfolio .institution-header{gap:10px}#met-portfolio .institution-logo{width:48px;height:48px;flex-basis:48px}}
+@media(max-width:520px){#met-portfolio .institution-header{gap:12px}#met-portfolio .institution-emblem{width:48px;height:48px;flex-basis:48px}}
 #met-portfolio .foot{padding:24px 0 32px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 #met-portfolio .back-top{position:fixed;bottom:20px;right:20px;z-index:25;display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--accent);box-shadow:var(--shadow);font-size:19px}
 #met-portfolio .reveal-ready{opacity:0;transform:translateY(14px);transition:opacity .48s,transform .48s}
@@ -171,21 +176,21 @@ body{margin:0;background:#f7f9f8}
 <span class="tag">R</span>
 <span class="tag">LaTeX</span>
 </div></div><div><h3>Research Areas</h3><ul><li>Climate policy and sustainability regulation</li><li>Carbon pricing and emissions trading systems</li><li>Carbon Border Adjustment Mechanism (CBAM)</li><li>ESG integration and sustainable finance</li><li>Sustainable and digital trade</li><li>Türkiye–EU trade relations</li><li>Applied panel-data econometrics</li></ul></div></div></section><section class="section" id="experience-en"><div class="section-head"><h2>Academic Background &amp; Experience</h2></div><div class="timeline-item">
-<div class="institution-header"><img class="institution-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Ankara_Hac%C4%B1_Bayram_Veli_University_logo_%28vertical_tr%29.svg" alt="" width="60" height="60" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"><div class="institution-info"><h3 class="subheading">Ankara Hacı Bayram Veli University</h3><p class="meta">PhD in International Trade | 2022–2026</p></div></div>
+<div class="institution-header"><span class="institution-emblem emblem-hbv" aria-hidden="true"><img class="institution-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Ankara_Hac%C4%B1_Bayram_Veli_University_logo_%28vertical_tr%29.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"></span><div class="institution-info"><h3 class="subheading">Ankara Hacı Bayram Veli University</h3><p class="meta">PhD in International Trade | 2022–2026</p></div></div>
 <ul>
 <li>Conducted empirical research on international trade, environmental economics and climate policy.</li>
 <li>Developed expertise in applied econometrics, panel data analysis and economic policy evaluation.</li>
 <li>Produced scholarly publications and conducted independent research.</li>
 </ul>
 </div><div class="timeline-item">
-<div class="institution-header"><img class="institution-logo round-logo" src="https://ankaramedipol.edu.tr/wp-content/uploads/2020/01/ankmed-400x400.png" alt="" width="60" height="60" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=function(){this.hidden=true};this.classList.remove('round-logo');this.src='https://brandlogovector.com/wp-content/uploads/2022/01/Ankara-Medipol-Universitesi-Logo.png'"><div class="institution-info"><h3 class="subheading">Ankara Medipol University</h3><p class="meta">Research Assistant | 2025–2026</p></div></div>
+<div class="institution-header"><span class="institution-emblem emblem-medipol" aria-hidden="true"><img class="institution-logo" src="https://images.seeklogo.com/logo-png/38/1/ankara-medipol-universitesi-logo-png_seeklogo-383132.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="if(this.naturalWidth/this.naturalHeight&gt;2)this.parentElement.classList.add('wide-source')" onerror="this.style.visibility='hidden'"></span><div class="institution-info"><h3 class="subheading">Ankara Medipol University</h3><p class="meta">Research Assistant | 2025–2026</p></div></div>
 <ul>
 <li>Supported teaching, course preparation and student communication.</li>
 <li>Contributed to literature reviews, academic writing, research data preparation and scientific materials.</li>
 <li>Conducted independent research on sustainability policy, carbon pricing, ESG integration and Türkiye–EU trade relations.</li>
 </ul>
 </div><div class="timeline-item">
-<div class="institution-header"><img class="institution-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/87/Ba%C5%9Fkent_%C3%9Cniversitesi_logo.svg" alt="" width="60" height="60" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"><div class="institution-info"><h3 class="subheading">Başkent University</h3><p class="meta">Research Assistant | 2023–2025</p></div></div>
+<div class="institution-header"><span class="institution-emblem emblem-baskent" aria-hidden="true"><img class="institution-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/87/Ba%C5%9Fkent_%C3%9Cniversitesi_logo.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"></span><div class="institution-info"><h3 class="subheading">Başkent University</h3><p class="meta">Research Assistant | 2023–2025</p></div></div>
 <ul>
 <li>Supported undergraduate teaching, course preparation, assessment processes and student communication.</li>
 <li>Contributed to literature reviews, data collection, data management and applied econometric analysis.</li>
@@ -275,21 +280,21 @@ body{margin:0;background:#f7f9f8}
 <span class="tag">R</span>
 <span class="tag">LaTeX</span>
 </div></div><div><h3>Araştırma Alanları</h3><ul><li>İklim politikası ve sürdürülebilirlik düzenlemeleri</li><li>Karbon fiyatlandırması ve emisyon ticaret sistemleri</li><li>Sınırda Karbon Düzenleme Mekanizması (SKDM)</li><li>ESG entegrasyonu ve sürdürülebilir finans</li><li>Sürdürülebilir ve dijital ticaret</li><li>Türkiye–AB ticari ilişkileri</li><li>Uygulamalı panel veri ekonometrisi</li></ul></div></div></section><section class="section" id="experience-tr"><div class="section-head"><h2>Akademik Eğitim ve Deneyim</h2></div><div class="timeline-item">
-<div class="institution-header"><img class="institution-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Ankara_Hac%C4%B1_Bayram_Veli_University_logo_%28vertical_tr%29.svg" alt="" width="60" height="60" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"><div class="institution-info"><h3 class="subheading">Ankara Hacı Bayram Veli Üniversitesi</h3><p class="meta">Uluslararası Ticaret Doktorası | 2022–2026</p></div></div>
+<div class="institution-header"><span class="institution-emblem emblem-hbv" aria-hidden="true"><img class="institution-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Ankara_Hac%C4%B1_Bayram_Veli_University_logo_%28vertical_tr%29.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"></span><div class="institution-info"><h3 class="subheading">Ankara Hacı Bayram Veli Üniversitesi</h3><p class="meta">Uluslararası Ticaret Doktorası | 2022–2026</p></div></div>
 <ul>
 <li>Uluslararası ticaret, çevre ekonomisi ve iklim politikaları üzerine ampirik araştırmalar yürüttü.</li>
 <li>Uygulamalı ekonometri, panel veri analizi ve ekonomik politika değerlendirmesi alanlarında uzmanlaştı.</li>
 <li>Bilimsel yayınlar ve bağımsız araştırma çalışmaları gerçekleştirdi.</li>
 </ul>
 </div><div class="timeline-item">
-<div class="institution-header"><img class="institution-logo round-logo" src="https://ankaramedipol.edu.tr/wp-content/uploads/2020/01/ankmed-400x400.png" alt="" width="60" height="60" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=function(){this.hidden=true};this.classList.remove('round-logo');this.src='https://brandlogovector.com/wp-content/uploads/2022/01/Ankara-Medipol-Universitesi-Logo.png'"><div class="institution-info"><h3 class="subheading">Ankara Medipol Üniversitesi</h3><p class="meta">Araştırma Görevlisi | 2025–2026</p></div></div>
+<div class="institution-header"><span class="institution-emblem emblem-medipol" aria-hidden="true"><img class="institution-logo" src="https://images.seeklogo.com/logo-png/38/1/ankara-medipol-universitesi-logo-png_seeklogo-383132.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="if(this.naturalWidth/this.naturalHeight&gt;2)this.parentElement.classList.add('wide-source')" onerror="this.style.visibility='hidden'"></span><div class="institution-info"><h3 class="subheading">Ankara Medipol Üniversitesi</h3><p class="meta">Araştırma Görevlisi | 2025–2026</p></div></div>
 <ul>
 <li>Ders hazırlığı, öğrenci iletişimi ve eğitim-öğretim faaliyetlerine destek sağladı.</li>
 <li>Literatür taraması, akademik yazım, veri düzenleme ve bilimsel materyal hazırlama süreçlerine katkıda bulundu.</li>
 <li>Sürdürülebilirlik politikaları, karbon fiyatlandırması, ESG entegrasyonu ve Türkiye–AB ticari ilişkileri üzerine bağımsız araştırmalar yürüttü.</li>
 </ul>
 </div><div class="timeline-item">
-<div class="institution-header"><img class="institution-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/87/Ba%C5%9Fkent_%C3%9Cniversitesi_logo.svg" alt="" width="60" height="60" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true"><div class="institution-info"><h3 class="subheading">Başkent Üniversitesi</h3><p class="meta">Araştırma Görevlisi | 2023–2025</p></div></div>
+<div class="institution-header"><span class="institution-emblem emblem-baskent" aria-hidden="true"><img class="institution-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/87/Ba%C5%9Fkent_%C3%9Cniversitesi_logo.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"></span><div class="institution-info"><h3 class="subheading">Başkent Üniversitesi</h3><p class="meta">Araştırma Görevlisi | 2023–2025</p></div></div>
 <ul>
 <li>Lisans düzeyindeki eğitim-öğretim, ders hazırlığı, ölçme-değerlendirme ve öğrenci iletişimi süreçlerine destek sağladı.</li>
 <li>Literatür taraması, veri toplama, veri düzenleme ve uygulamalı ekonometrik analiz faaliyetlerine katkıda bulundu.</li>
